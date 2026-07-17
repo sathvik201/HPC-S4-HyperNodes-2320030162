@@ -19,7 +19,6 @@ A high-performance **N-Body Gravitational Simulation** that leverages **MPI, Ope
 
 ## 🛠️ Technologies Used
 
-- C++
 - CUDA
 - MPI (OpenMPI)
 - OpenMP
